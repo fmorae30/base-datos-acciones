@@ -12,7 +12,7 @@
       "filas": 3070,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     },
     "BATT": {
       "error": "",
@@ -128,10 +128,10 @@
     },
     "IONQ": {
       "error": "",
-      "filas": 1486,
+      "filas": 1487,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "JPM": {
       "error": "",
@@ -191,10 +191,10 @@
     },
     "MU": {
       "error": "",
-      "filas": 9457,
+      "filas": 9458,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "NEE": {
       "error": "",
@@ -261,10 +261,10 @@
     },
     "SONY": {
       "error": "",
-      "filas": 13199,
+      "filas": 13200,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "TDG": {
       "error": "",
@@ -278,7 +278,7 @@
       "filas": 4134,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     },
     "UNH": {
       "error": "",
@@ -306,8 +306,8 @@
       "filas": 1575,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     }
   },
-  "ultima_corrida": "2026-12-04 01:55 UTC"
+  "ultima_corrida": "2026-12-04 11:19 UTC"
 }
