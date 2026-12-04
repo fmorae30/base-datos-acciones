@@ -5,7 +5,7 @@
       "filas": 1018,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     },
     "BABA": {
       "error": "",
@@ -19,112 +19,112 @@
       "filas": 2136,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     },
     "BCH": {
       "error": "",
       "filas": 6267,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     },
     "CASH": {
       "error": "",
       "filas": 8358,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     },
     "CB": {
       "error": "",
       "filas": 10642,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     },
     "COIN": {
       "error": "",
       "filas": 1418,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     },
     "COST": {
       "error": "",
       "filas": 10180,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     },
     "CRCL": {
       "error": "",
       "filas": 378,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     },
     "CVX": {
       "error": "",
-      "filas": 14350,
+      "filas": 14351,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "DAL": {
       "error": "",
-      "filas": 4928,
+      "filas": 4929,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "ENSG": {
       "error": "",
-      "filas": 4795,
+      "filas": 4796,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "FLEX": {
       "error": "",
-      "filas": 8232,
+      "filas": 8233,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "FSLR": {
       "error": "",
-      "filas": 5040,
+      "filas": 5041,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "GLD": {
       "error": "",
-      "filas": 5544,
+      "filas": 5545,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "GOOGL": {
       "error": "",
-      "filas": 5608,
+      "filas": 5609,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "HESAY": {
       "error": "",
-      "filas": 4341,
+      "filas": 4343,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-01",
-      "ultima_revision": "2026-12-02"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "IBDRY": {
       "error": "",
-      "filas": 4879,
+      "filas": 4880,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "IONQ": {
       "error": "",
@@ -135,59 +135,59 @@
     },
     "JPM": {
       "error": "",
-      "filas": 10815,
+      "filas": 10816,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "KO": {
       "error": "",
-      "filas": 16337,
+      "filas": 16338,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "KOID": {
       "error": "",
-      "filas": 376,
+      "filas": 377,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-02"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "LLY": {
       "error": "",
-      "filas": 13740,
+      "filas": 13741,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "LMT": {
       "error": "",
-      "filas": 12583,
+      "filas": 12584,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "MCD": {
       "error": "",
-      "filas": 14350,
+      "filas": 14351,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "MCHI": {
       "error": "",
-      "filas": 3942,
+      "filas": 3943,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-02"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "MSFT": {
       "error": "",
       "filas": 10261,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     },
     "MU": {
       "error": "",
@@ -198,66 +198,66 @@
     },
     "NEE": {
       "error": "",
-      "filas": 10956,
+      "filas": 10957,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "NOC": {
       "error": "",
-      "filas": 11321,
+      "filas": 11322,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "NOVT": {
       "error": "",
-      "filas": 2745,
+      "filas": 2746,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "QCOM": {
       "error": "",
-      "filas": 8803,
+      "filas": 8804,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "QTUM": {
       "error": "",
-      "filas": 2072,
+      "filas": 2073,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-02"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "RCL": {
       "error": "",
-      "filas": 8458,
+      "filas": 8459,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "RGTI": {
       "error": "",
-      "filas": 1411,
+      "filas": 1412,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-02"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "RRX": {
       "error": "",
-      "filas": 10835,
+      "filas": 10836,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "SCCO": {
       "error": "",
-      "filas": 7778,
+      "filas": 7779,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-02",
-      "ultima_revision": "2026-12-03"
+      "ultima_fecha": "2026-12-03",
+      "ultima_revision": "2026-12-04"
     },
     "SONY": {
       "error": "",
@@ -271,7 +271,7 @@
       "filas": 5214,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     },
     "TSLA": {
       "error": "",
@@ -285,21 +285,21 @@
       "filas": 9241,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     },
     "USAR": {
       "error": "",
       "filas": 851,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     },
     "WMT": {
       "error": "",
       "filas": 13681,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-03",
-      "ultima_revision": "2026-12-03"
+      "ultima_revision": "2026-12-04"
     },
     "XPEV": {
       "error": "",
@@ -309,5 +309,5 @@
       "ultima_revision": "2026-12-03"
     }
   },
-  "ultima_corrida": "2026-12-03 21:53 UTC"
+  "ultima_corrida": "2026-12-04 01:55 UTC"
 }
