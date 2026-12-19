@@ -114,10 +114,10 @@
     },
     "HESAY": {
       "error": "",
-      "filas": 4353,
+      "filas": 4354,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-17",
-      "ultima_revision": "2026-12-18"
+      "ultima_fecha": "2026-12-18",
+      "ultima_revision": "2026-12-19"
     },
     "IBDRY": {
       "error": "",
@@ -149,10 +149,10 @@
     },
     "KOID": {
       "error": "",
-      "filas": 387,
+      "filas": 388,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-17",
-      "ultima_revision": "2026-12-18"
+      "ultima_fecha": "2026-12-18",
+      "ultima_revision": "2026-12-19"
     },
     "LLY": {
       "error": "",
@@ -177,10 +177,10 @@
     },
     "MCHI": {
       "error": "",
-      "filas": 3953,
+      "filas": 3954,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-17",
-      "ultima_revision": "2026-12-18"
+      "ultima_fecha": "2026-12-18",
+      "ultima_revision": "2026-12-19"
     },
     "MSFT": {
       "error": "",
@@ -226,10 +226,10 @@
     },
     "QTUM": {
       "error": "",
-      "filas": 2083,
+      "filas": 2084,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-17",
-      "ultima_revision": "2026-12-18"
+      "ultima_fecha": "2026-12-18",
+      "ultima_revision": "2026-12-19"
     },
     "RCL": {
       "error": "",
@@ -309,5 +309,5 @@
       "ultima_revision": "2026-12-19"
     }
   },
-  "ultima_corrida": "2026-12-19 01:45 UTC"
+  "ultima_corrida": "2026-12-19 06:01 UTC"
 }
