@@ -114,10 +114,10 @@
     },
     "HESAY": {
       "error": "",
-      "filas": 4354,
+      "filas": 4355,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-18",
-      "ultima_revision": "2026-12-19"
+      "ultima_fecha": "2026-12-21",
+      "ultima_revision": "2026-12-22"
     },
     "IBDRY": {
       "error": "",
@@ -177,10 +177,10 @@
     },
     "MCHI": {
       "error": "",
-      "filas": 3954,
+      "filas": 3955,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-18",
-      "ultima_revision": "2026-12-19"
+      "ultima_fecha": "2026-12-21",
+      "ultima_revision": "2026-12-22"
     },
     "MSFT": {
       "error": "",
@@ -309,5 +309,5 @@
       "ultima_revision": "2026-12-22"
     }
   },
-  "ultima_corrida": "2026-12-22 03:36 UTC"
+  "ultima_corrida": "2026-12-22 07:27 UTC"
 }
