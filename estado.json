@@ -114,10 +114,10 @@
     },
     "HESAY": {
       "error": "",
-      "filas": 4356,
+      "filas": 4357,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-22",
-      "ultima_revision": "2026-12-23"
+      "ultima_fecha": "2026-12-23",
+      "ultima_revision": "2026-12-24"
     },
     "IBDRY": {
       "error": "",
@@ -128,10 +128,10 @@
     },
     "IONQ": {
       "error": "",
-      "filas": 1500,
+      "filas": 1501,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-22",
-      "ultima_revision": "2026-12-23"
+      "ultima_fecha": "2026-12-23",
+      "ultima_revision": "2026-12-24"
     },
     "JPM": {
       "error": "",
@@ -149,10 +149,10 @@
     },
     "KOID": {
       "error": "",
-      "filas": 390,
+      "filas": 391,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-22",
-      "ultima_revision": "2026-12-23"
+      "ultima_fecha": "2026-12-23",
+      "ultima_revision": "2026-12-24"
     },
     "LLY": {
       "error": "",
@@ -177,10 +177,10 @@
     },
     "MCHI": {
       "error": "",
-      "filas": 3956,
+      "filas": 3957,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-22",
-      "ultima_revision": "2026-12-23"
+      "ultima_fecha": "2026-12-23",
+      "ultima_revision": "2026-12-24"
     },
     "MSFT": {
       "error": "",
@@ -226,10 +226,10 @@
     },
     "QTUM": {
       "error": "",
-      "filas": 2086,
+      "filas": 2087,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-22",
-      "ultima_revision": "2026-12-23"
+      "ultima_fecha": "2026-12-23",
+      "ultima_revision": "2026-12-24"
     },
     "RCL": {
       "error": "",
@@ -240,10 +240,10 @@
     },
     "RGTI": {
       "error": "",
-      "filas": 1425,
+      "filas": 1426,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-22",
-      "ultima_revision": "2026-12-23"
+      "ultima_fecha": "2026-12-23",
+      "ultima_revision": "2026-12-24"
     },
     "RRX": {
       "error": "",
@@ -309,5 +309,5 @@
       "ultima_revision": "2026-12-24"
     }
   },
-  "ultima_corrida": "2026-12-24 02:57 UTC"
+  "ultima_corrida": "2026-12-24 07:14 UTC"
 }
