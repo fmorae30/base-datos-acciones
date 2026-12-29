@@ -114,10 +114,10 @@
     },
     "HESAY": {
       "error": "",
-      "filas": 4359,
+      "filas": 4360,
       "fuente": "tiingo",
-      "ultima_fecha": "2026-12-25",
-      "ultima_revision": "2026-12-26"
+      "ultima_fecha": "2026-12-28",
+      "ultima_revision": "2026-12-29"
     },
     "IBDRY": {
       "error": "",
@@ -309,5 +309,5 @@
       "ultima_revision": "2026-12-29"
     }
   },
-  "ultima_corrida": "2026-12-29 04:29 UTC"
+  "ultima_corrida": "2026-12-29 07:59 UTC"
 }
