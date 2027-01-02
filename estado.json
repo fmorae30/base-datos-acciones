@@ -117,7 +117,7 @@
       "filas": 4363,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-31",
-      "ultima_revision": "2027-01-01"
+      "ultima_revision": "2027-01-02"
     },
     "IBDRY": {
       "error": "",
@@ -131,7 +131,7 @@
       "filas": 1507,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-31",
-      "ultima_revision": "2027-01-01"
+      "ultima_revision": "2027-01-02"
     },
     "JPM": {
       "error": "",
@@ -152,7 +152,7 @@
       "filas": 397,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-31",
-      "ultima_revision": "2027-01-01"
+      "ultima_revision": "2027-01-02"
     },
     "LLY": {
       "error": "",
@@ -180,7 +180,7 @@
       "filas": 3963,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-31",
-      "ultima_revision": "2027-01-01"
+      "ultima_revision": "2027-01-02"
     },
     "MSFT": {
       "error": "",
@@ -229,7 +229,7 @@
       "filas": 2093,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-31",
-      "ultima_revision": "2027-01-01"
+      "ultima_revision": "2027-01-02"
     },
     "RCL": {
       "error": "",
@@ -243,7 +243,7 @@
       "filas": 1432,
       "fuente": "tiingo",
       "ultima_fecha": "2026-12-31",
-      "ultima_revision": "2027-01-01"
+      "ultima_revision": "2027-01-02"
     },
     "RRX": {
       "error": "",
@@ -309,5 +309,5 @@
       "ultima_revision": "2027-01-02"
     }
   },
-  "ultima_corrida": "2027-01-02 02:58 UTC"
+  "ultima_corrida": "2027-01-02 07:38 UTC"
 }
